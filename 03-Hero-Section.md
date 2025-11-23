@@ -8,26 +8,40 @@ Tasks:
 Task 1: Hero Component Structure
 Create components/sections/Hero.tsx:
 - Full viewport height (min-h-screen)
-- Dark background (bg-[#050505]) with subtle gradient overlay
+- Theme-adaptive background:
+  * Light: bg-gradient-to-br from-slate-50 via-white to-cyan-50
+  * Dark: dark:bg-[#050505] with dark:bg-gradient-to-br dark:from-[#050505] dark:to-[#0a0a0f]
 - Centered content with max-width container
 - Flex layout for vertical/horizontal centering
-- Tech-inspired grid pattern background (subtle, using CSS or SVG)
+- Tech-inspired grid pattern background (subtle, theme-aware using CSS or SVG)
 
 Task 2: Hero Content & Typography
 Add hero content:
-- Main headline: "Precision 3D Printing for Your Vision" (text-6xl md:text-7xl, font-display, gradient text cyan to purple)
-- Subheadline: "From rapid prototyping to custom manufacturing - we bring your ideas to life with cutting-edge 3D printing technology" (text-xl, text-zinc-400)
+- Main headline: "Precision 3D Printing for Your Vision" 
+  * Size: text-6xl md:text-7xl
+  * Font: font-display
+  * Gradient text cyan to purple (works in both themes)
+  * Light: from-cyan-600 to-purple-600
+  * Dark: dark:from-cyan-400 dark:to-purple-400
+- Subheadline: "From rapid prototyping to custom manufacturing - we bring your ideas to life with cutting-edge 3D printing technology"
+  * Size: text-xl
+  * Light: text-slate-600
+  * Dark: dark:text-zinc-400
 - Two CTA buttons:
-  * Primary: "Explore Portfolio" (bg-cyan-500 hover:bg-cyan-400 with glow effect)
-  * Secondary: "Upload Design" (border border-cyan-500/50 hover:bg-cyan-500/10 backdrop-blur)
+  * Primary: "Explore Portfolio" (bg-cyan-500 hover:bg-cyan-600 text-white shadow-lg)
+  * Secondary: "Upload Design" 
+    - Light: border border-slate-300 hover:bg-slate-100 text-slate-700
+    - Dark: dark:border dark:border-cyan-500/50 dark:hover:bg-cyan-500/10 dark:text-white dark:backdrop-blur
 - Use proper spacing and typography hierarchy
 - Sharp corners (rounded-md maximum)
 
 Task 3: Hero Background Effect
-Add visual interest:
-- Animated grid pattern overlay (subtle, tech-inspired)
+Add visual interest (theme-aware):
+- Animated grid pattern overlay (subtle, adapts to theme)
 - Floating 3D geometric shapes with subtle parallax
-- Gradient orbs with blur effects (cyan and purple)
+- Gradient orbs with blur effects:
+  * Light: soft cyan and purple with opacity
+  * Dark: brighter cyan and purple with glow
 - Keep it subtle, not distracting
 - Use transform-gpu for performance
 

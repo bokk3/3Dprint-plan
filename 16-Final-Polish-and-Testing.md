@@ -22,11 +22,13 @@ Task 2: Accessibility Audit (A11y)
 Comprehensive accessibility check:
 - Screen reader testing (NVDA, JAWS, VoiceOver)
 - Complete keyboard navigation flow (Tab, Enter, ESC, Arrows)
-- Color contrast analyzer (ensure cyan text meets WCAG AA on dark backgrounds)
+- Color contrast analyzer (ensure WCAG AA in both themes):
+  * Light mode: cyan/purple text on white backgrounds
+  * Dark mode: cyan/purple text on dark backgrounds
 - All interactive elements have proper ARIA labels
 - Form inputs have associated labels
 - Focus management in modals and dialogs
-- Focus states visible with cyan outline (ring-2 ring-cyan-500)
+- Focus states visible:\n  * Light: ring-2 ring-cyan-500\n  * Dark: dark:ring-2 dark:ring-cyan-400
 - Run axe DevTools for automated checking
 - Alt text on all images (descriptive for 3D prints)
 - Heading hierarchy (h1 → h2 → h3)

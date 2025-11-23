@@ -27,11 +27,14 @@ Add magnetic buttons/cards:
 Task 3: Scroll Progress Indicator
 
 Create components/ui/ScrollProgress.tsx:
-- Thin cyan gradient line at top showing scroll progress
+- Thin gradient line at top showing scroll progress
+  * Light: gradient from cyan-500 to purple-500
+  * Dark: gradient from cyan-400 to purple-400
 - Smooth animation with Framer Motion
 - Fixed position (fixed top-0 z-50)
 - Use Framer Motion useScroll
-- Height: 2-3px, gradient from cyan to purple
+- Height: 2-3px
+- Blends with theme
 
 Task 4: Page Transitions
 

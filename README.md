@@ -13,12 +13,25 @@ This repository contains a comprehensive 18-step plan for building a modern, cut
 
 ## Design System
 
-### Color Palette (Modern Tech Aesthetic)
+### Color Palette (Light Mode First with Dark Mode Support)
+
+**Light Mode (Default)**
+- **Background**: `#ffffff`, `#f8fafc` (white to light gray)
+- **Surface**: `#ffffff` with subtle shadows
+- **Text**: `#0f172a`, `#334155` (dark slate)
+- **Borders**: `#e2e8f0`, `#cbd5e1` (light slate)
+
+**Dark Mode (System Preference)**
 - **Background**: `#050505`, `#0a0a0f` (deep dark with subtle blue tint)
-- **Primary**: Electric blue/cyan (`#00d4ff`, `#0ea5e9`)
+- **Surface**: Glassmorphism (`bg-white/5`)
+- **Text**: `#ffffff`, `#e2e8f0` (white to light gray)
+- **Borders**: `rgba(255,255,255,0.1)` (white/10)
+
+**Brand Colors (Both Themes)**
+- **Primary**: Electric blue/cyan (`#0ea5e9`, `#06b6d4`)
 - **Secondary**: Vibrant purple (`#a855f7`, `#c026d3`)
-- **Accent**: Neon cyan (`#22d3ee`)
-- **Success**: Neon green (`#10b981`)
+- **Accent**: Cyan (`#22d3ee`)
+- **Success**: Emerald (`#10b981`)
 
 ### Typography
 - **Primary Font**: Inter (clean, modern body text)
@@ -26,11 +39,18 @@ This repository contains a comprehensive 18-step plan for building a modern, cut
 - **Monospace**: JetBrains Mono (for technical specs and code)
 
 ### Design Principles
-- **Glassmorphism**: `backdrop-blur-md`, `bg-white/5`, `border border-white/10`
+- **Theme Switching**:
+  - Light mode by default
+  - Automatic dark mode based on system preference (`prefers-color-scheme`)
+  - Optional manual toggle (user preference saved to localStorage)
+  - Smooth transitions between themes
+- **Glassmorphism** (theme-aware):
+  - Light: `backdrop-blur-md bg-black/5 border border-black/10 shadow-sm`
+  - Dark: `dark:backdrop-blur-md dark:bg-white/5 dark:border-white/10`
 - **Sharp Corners**: Minimal border-radius (rounded-sm, rounded-md preferred)
-- **Transparency**: Extensive use of opacity overlays (`bg-white/5`, `bg-blue-500/10`)
-- **Neon Glow Effects**: Hover states with cyan glow
-- **Tech-Inspired**: Grid patterns, geometric shapes, futuristic aesthetic
+- **Transparency**: Extensive use of opacity overlays (theme-specific)
+- **Hover Effects**: Glow and state changes (adapts to theme)
+- **Tech-Inspired**: Grid patterns, geometric shapes, modern aesthetic
 
 ## Tech Stack (2026 Ready)
 - **Framework**: Next.js 16 (App Router)
@@ -124,12 +144,13 @@ This repository contains a comprehensive 18-step plan for building a modern, cut
 Each plan file contains detailed tasks for implementing that specific aspect of the website. Follow the plans sequentially for best results, as later plans build upon earlier ones.
 
 ## Refactoring Summary
-- **From**: Metalworking/woodworking business (bronze/steel colors, industrial aesthetic)
-- **To**: 3D printing business "3Dworks" (cyan/purple colors, tech-forward aesthetic)
+- **From**: Metalworking/woodworking business (bronze/steel colors, industrial aesthetic, dark theme only)
+- **To**: 3D printing business "3Dworks" (cyan/purple colors, tech-forward aesthetic, light mode first with dark mode support)
 - **Changed**: All 20 files (PROJECT_CONTEXT, .ai-rules, 18 plan files)
-- **Design**: Industrial → Modern tech/glassmorphism
+- **Design**: Industrial dark → Modern light-first with system dark mode
 - **Services**: Metalwork → 3D printing (prototyping, custom parts, design)
 - **Content**: Craftsmanship focus → Precision & innovation focus
+- **Theme**: Dark-only → Light mode first with automatic dark mode (system preference)
 
 ## Next Steps
 1. Review each plan file to ensure alignment with your business needs

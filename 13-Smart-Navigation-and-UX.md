@@ -20,8 +20,10 @@ Task 2: Back to Top Button
 Create components/ui/BackToTop.tsx:
 - Appears after scrolling down 500px
 - Fixed bottom-right position (with spacing for quote calculator if present)
-- Glassmorphism circular button (bg-white/5 backdrop-blur-md)
-- Cyan border with glow on hover
+- Glassmorphism circular button (theme-aware):
+  * Light: bg-white border border-slate-200 shadow-lg text-slate-700
+  * Dark: dark:bg-white/5 dark:backdrop-blur-md dark:border-white/10 dark:text-white
+- Cyan border with glow on hover (both themes)
 - Up arrow icon (lucide-react)
 - Smooth scroll to top animation
 - Fade in/out based on scroll position

@@ -14,7 +14,12 @@ Create components/sections/About.tsx:
   * Cutting-edge technology and equipment  
   * Commitment to quality and precision
   * Industries served (aerospace, automotive, medical, consumer products)
-- Glassmorphism card design (bg-white/5 backdrop-blur-md)
+- Glassmorphism card design (theme-aware):
+  * Light: bg-white border border-slate-200 shadow-md
+  * Dark: dark:bg-white/5 dark:backdrop-blur-md dark:border-white/10
+- Text colors:
+  * Light: text-slate-600
+  * Dark: dark:text-slate-300
 
 Task 2: Stats/Achievements Section
 Add key metrics to About:

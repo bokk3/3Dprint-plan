@@ -15,12 +15,20 @@ Create lib/process-data.ts:
 Task 2: Process Step Component
 Create components/sections/Process/ProcessStep.tsx:
 - Horizontal or vertical timeline layout
-- Glassmorphism card for each step (bg-white/5 backdrop-blur-md)
+- Glassmorphism card for each step (theme-aware):
+  * Light: bg-white border border-slate-200 shadow-md
+  * Dark: dark:bg-white/5 dark:backdrop-blur-md dark:border-white/10
 - Step number in cyan gradient circle
 - Icon (lucide-react) with cyan color
-- Title (font-display, white)
-- Description (text-zinc-400)
-- Connecting line between steps (border-white/10 with cyan gradient)
+- Title (font-display):
+  * Light: text-slate-900
+  * Dark: dark:text-white
+- Description:
+  * Light: text-slate-600
+  * Dark: dark:text-zinc-400
+- Connecting line between steps:
+  * Light: border-slate-300 with cyan gradient
+  * Dark: dark:border-white/10 with cyan gradient
 - Sharp corners (rounded-md)
 
 Task 3: Process Timeline Section

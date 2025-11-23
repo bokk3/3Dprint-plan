@@ -7,10 +7,14 @@ navigation with glassmorphism, footer, and modern button/card variations.
 Tasks:
 Task 1: Create Navbar Component
 Create components/sections/Navbar.tsx:
-- Sticky header with glassmorphism (backdrop-blur-md bg-black/50 border-b border-white/10)
+- Sticky header with glassmorphism (theme-aware):
+  * Light: backdrop-blur-md bg-white/80 border-b border-slate-200
+  * Dark: dark:backdrop-blur-md dark:bg-black/50 dark:border-white/10
 - Logo on left (text: "3Dworks" with gradient effect from cyan to purple)
 - Nav links center: Home, Portfolio, Services, Technology, Contact
-- CTA button right: "Get Started" (bg-cyan-500 hover:bg-cyan-400 with subtle glow effect)
+  * Light: text-slate-700 hover:text-cyan-600
+  * Dark: dark:text-slate-200 dark:hover:text-cyan-400
+- CTA button right: "Get Started" (bg-cyan-500 hover:bg-cyan-600 text-white)
 - Mobile hamburger menu with smooth slide-in animation
 - Smooth scroll to sections with offset
 - Use Framer Motion for entrance animation
@@ -19,9 +23,13 @@ Create components/sections/Navbar.tsx:
 
 Task 2: Create Footer Component
 Create components/sections/Footer.tsx:
-- Dark background (bg-[#0a0a0f] border-t border-white/10)
+- Theme-adaptive background:
+  * Light: bg-slate-50 border-t border-slate-200
+  * Dark: dark:bg-[#0a0a0f] dark:border-white/10
 - Three columns: About 3Dworks, Quick Links, Contact Info
-- Social media icons with hover glow effects (cyan)
+  * Text light: text-slate-600
+  * Text dark: dark:text-slate-400
+- Social media icons with hover effects (cyan accent)
 - Newsletter signup with file upload mention
 - Copyright text with cyan accent
 - Modern grid layout with minimal spacing

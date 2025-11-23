@@ -11,8 +11,10 @@ Create components/sections/Contact/ContactForm.tsx:
 - Fields: name, email, phone, project type (dropdown: Prototyping, Custom Parts, Design Services, Quote Request), message
 - File upload for 3D models (STL, OBJ, STEP files) - optional
 - Use shadcn Input, Textarea, Select components
-- Glassmorphism styling (bg-white/5 backdrop-blur-md border border-white/10)
-- Cyan submit button (bg-cyan-500 hover:bg-cyan-400)
+- Glassmorphism styling (theme-aware):
+  * Light: bg-white border border-slate-200 shadow-md
+  * Dark: dark:bg-white/5 dark:backdrop-blur-md dark:border-white/10
+- Cyan submit button (bg-cyan-500 hover:bg-cyan-600 text-white)
 - Loading state during submission with spinner
 - Success/error messages with animations
 - Sharp corners (rounded-md)
@@ -39,10 +41,12 @@ Task 4: Contact Section
 Create components/sections/Contact.tsx:
 - Section heading: "Let's Build Together" (gradient text)
 - Subheading: "Upload your design or tell us about your project"
+  * Light: text-slate-600
+  * Dark: dark:text-slate-400
 - ContactForm component
 - Contact info sidebar: email, phone, response time
 - Two column layout on desktop (form + info)
-- Glassmorphism cards with dark background
+- Glassmorphism cards (theme-aware)
 
 Task 5: Add to Homepage
 

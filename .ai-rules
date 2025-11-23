@@ -15,20 +15,36 @@
 - ONLY use Tailwind utility classes (core utilities, no arbitrary values unless necessary)
 - shadcn/ui components for all UI elements
 - Mobile-first: write sm: md: lg: xl: breakpoints
-- Dark theme by default: bg-[#050505] bg-[#0a0a0f] text-white
+- Light mode first, dark mode via dark: prefix (automatically switches on system preference)
+- Light mode: bg-white bg-slate-50 text-slate-900 text-slate-600
+- Dark mode: dark:bg-[#050505] dark:bg-[#0a0a0f] dark:text-white
 - Modern aesthetic with minimal rounding (rounded-sm, rounded-md preferred over rounded-lg)
-- Glassmorphism: backdrop-blur-md bg-white/5 border border-white/10
+- Glassmorphism (theme-aware):
+  - Light: backdrop-blur-md bg-black/5 border border-black/10 shadow-sm
+  - Dark: dark:backdrop-blur-md dark:bg-white/5 dark:border-white/10
 - Consistent spacing: p-4, p-6, p-8, p-12 pattern
 - NO custom CSS files, NO styled-components, NO emotion
 
 ### Color System
-- Primary: text-cyan-400 bg-cyan-500 border-cyan-500
-- Secondary: text-purple-400 bg-purple-500 border-purple-500
-- Accent: text-cyan-300 bg-cyan-400
-- Success: text-emerald-400 bg-emerald-500
-- Backgrounds: bg-[#050505] bg-[#0a0a0f] bg-zinc-950
-- Overlays: bg-white/5 bg-blue-500/10 bg-purple-500/10
-- Borders: border-white/10 border-cyan-500/20
+**Light Mode (default):**
+- Backgrounds: bg-white bg-slate-50 bg-gray-50
+- Text: text-slate-900 text-slate-600 text-slate-500
+- Borders: border-slate-200 border-slate-300
+- Surface cards: bg-white border border-slate-200 shadow-sm
+- Overlays: bg-black/5 bg-slate-500/10
+
+**Dark Mode (dark: prefix):**
+- Backgrounds: dark:bg-[#050505] dark:bg-[#0a0a0f] dark:bg-zinc-950
+- Text: dark:text-white dark:text-slate-200 dark:text-slate-400
+- Borders: dark:border-white/10 dark:border-slate-800
+- Surface cards: dark:bg-white/5 dark:backdrop-blur-md dark:border-white/10
+- Overlays: dark:bg-white/5 dark:bg-blue-500/10
+
+**Brand Colors (both modes):**
+- Primary: text-cyan-500 bg-cyan-500 border-cyan-500 hover:bg-cyan-600
+- Secondary: text-purple-500 bg-purple-500 border-purple-500
+- Accent: text-cyan-400 bg-cyan-400
+- Success: text-emerald-500 bg-emerald-500
 
 ### Component Patterns
 ```typescript

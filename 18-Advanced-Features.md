@@ -19,7 +19,9 @@ Add blog section for 3D printing content:
 - Tag system
 - Search functionality
 - RSS feed generation
-- Glassmorphism card design for blog posts
+- Glassmorphism card design for blog posts (theme-aware):
+  * Light: bg-white border border-slate-200 shadow-md hover:shadow-lg
+  * Dark: dark:bg-white/5 dark:backdrop-blur-md dark:border-white/10
 - Author profiles
 
 Task 2: Interactive 3D Model Viewer
@@ -66,7 +68,9 @@ User authentication and project management:
 - Track order status
 - Reorder previous projects
 - Save favorite materials/settings
-- Glassmorphism dashboard design
+- Glassmorphism dashboard design (theme-aware):
+  * Light: bg-slate-50 with white cards (border border-slate-200)
+  * Dark: dark:bg-[#050505] with dark:bg-white/5 cards
 
 Task 5: Material Comparison Tool
 

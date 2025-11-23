@@ -16,11 +16,21 @@ Create lib/services-data.ts:
 Task 2: Service Card Component
 
 Create components/sections/Services/ServiceCard.tsx:
-- Glassmorphism card (bg-white/5 backdrop-blur-md border border-white/10)
-- Hover effect: lift + glow (hover:border-cyan-500/50 hover:-translate-y-2)
-- Icon at top (lucide-react, cyan-400 color in gradient background circle)
-- Title (font-display, text-white)
-- Description (text-zinc-400)
+- Glassmorphism card (theme-aware):
+  * Light: bg-white border border-slate-200 shadow-md hover:shadow-xl
+  * Dark: dark:bg-white/5 dark:backdrop-blur-md dark:border-white/10
+- Hover effect: lift + glow (hover:-translate-y-2)
+  * Light: hover:border-cyan-500
+  * Dark: dark:hover:border-cyan-500/50
+- Icon at top (lucide-react, cyan-500 color in gradient background circle)
+  * Light: bg-cyan-50 in light mode
+  * Dark: dark:bg-cyan-500/10 in dark mode
+- Title (font-display):
+  * Light: text-slate-900
+  * Dark: dark:text-white
+- Description:
+  * Light: text-slate-600
+  * Dark: dark:text-zinc-400
 - Sharp corners (rounded-md)
 - Smooth transitions with transform-gpu
 

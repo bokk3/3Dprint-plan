@@ -14,7 +14,9 @@ Enhance portfolio functionality:
 - Smooth transition animations when filtering
 - Show count of filtered items
 - "Clear all filters" button with cyan accent
-- Glassmorphism filter panel
+- Glassmorphism filter panel (theme-aware):
+  * Light: bg-white/95 backdrop-blur border border-slate-200
+  * Dark: dark:bg-black/50 dark:backdrop-blur dark:border-white/10
 
 Task 2: Enhanced Contact Form Features
 
@@ -33,9 +35,11 @@ Task 3: Quick Quote Calculator (Optional but valuable)
 
 Add interactive quote estimator:
 - Fixed bottom-right floating button ("Quick Quote")
-- Opens slide-in panel with glassmorphism
+- Opens slide-in panel with glassmorphism (theme-aware):
+  * Light: bg-white border border-slate-200 shadow-2xl
+  * Dark: dark:bg-zinc-900/95 dark:backdrop-blur-xl dark:border-white/10
 - Inputs: dimensions (L×W×H), material, quantity, rush option
-- Real-time price estimate based on simple calculation
+- Real-time price calculation algorithm
 - "Request detailed quote" CTA
 - Animated slide-in/out transitions
 - Cyan accent colors
@@ -43,7 +47,9 @@ Add interactive quote estimator:
 Task 4: Newsletter & Updates Signup
 
 Add to footer or separate section:
-- Email capture form with glassmorphism design
+- Email capture form with glassmorphism design (theme-aware):
+  * Light: bg-white border border-slate-200 shadow-sm
+  * Dark: dark:bg-white/5 dark:backdrop-blur dark:border-white/10
 - "Get project inspiration & 3D printing tips" messaging
 - Server action to save to database
 - Success animation with confirmation message

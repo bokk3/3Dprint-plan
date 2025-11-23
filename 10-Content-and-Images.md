@@ -37,8 +37,13 @@ Create components/sections/Testimonials.tsx:
 - Client name, company, and project type
 - Use shadcn Carousel component or custom Framer Motion slider
 - Autoplay with manual controls
-- Glassmorphism card design (bg-white/5 backdrop-blur-md)
+- Glassmorphism card design (theme-aware):
+  * Light: bg-white border border-slate-200 shadow-md
+  * Dark: dark:bg-white/5 dark:backdrop-blur-md dark:border-white/10
 - Quote marks in cyan gradient
+- Text colors:
+  * Light: text-slate-700
+  * Dark: dark:text-slate-300
 
 Task 4: Stats/Numbers Section
 

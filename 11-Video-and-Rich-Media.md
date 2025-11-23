@@ -22,7 +22,9 @@ Add interactive 3D model preview:
 - Small 3D model viewer in Hero or About section
 - Rotating 3D printed object showcase
 - Mouse/touch interaction to rotate
-- Glassmorphism frame around viewer
+- Glassmorphism frame around viewer (theme-aware):
+  * Light: bg-white/90 backdrop-blur border border-slate-200
+  * Dark: dark:bg-black/50 dark:backdrop-blur dark:border-white/10
 - Loading state with skeleton
 - Fallback for devices without WebGL
 
@@ -34,7 +36,9 @@ Create components/sections/Portfolio/PortfolioModal.tsx:
 - Full project details panel (material, specs, process)
 - Optional: embedded 3D model viewer for some projects
 - Close button and keyboard navigation (ESC key)
-- Use shadcn Dialog component with glassmorphism
+- Use shadcn Dialog component with glassmorphism (theme-aware):
+  * Light: bg-white border border-slate-200 shadow-2xl
+  * Dark: dark:bg-zinc-900/95 dark:backdrop-blur-xl dark:border-white/10
 - Smooth enter/exit animations
 - Sharp corners (rounded-md)
 

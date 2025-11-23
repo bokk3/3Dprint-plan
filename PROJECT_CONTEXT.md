@@ -13,23 +13,36 @@ Build a cutting-edge, visually stunning landing page that showcases precision 3D
 - Docker deployment ready
 
 ## Design Philosophy
-- **Modern Dark UI**: Tech-forward aesthetic with glassmorphism and blur effects
+- **Light Mode First**: Clean, modern light UI with automatic dark mode based on system preference
 - **Color Palette**:
-  - Background: #050505, #0a0a0f (deep dark with subtle blue tint)
-  - Primary: Electric blue/cyan (#00d4ff, #0ea5e9)
-  - Secondary: Vibrant purple (#a855f7, #c026d3)
-  - Accent: Neon cyan (#22d3ee)
-  - Success: Neon green (#10b981)
+  - **Light Mode**:
+    - Background: #ffffff, #f8fafc (white to light gray)
+    - Surface: #ffffff with subtle shadows
+    - Text: #0f172a, #334155 (dark slate)
+  - **Dark Mode**:
+    - Background: #050505, #0a0a0f (deep dark with subtle blue tint)
+    - Surface: glassmorphism cards (bg-white/5 in dark)
+    - Text: #ffffff, #e2e8f0 (white to light gray)
+  - **Brand Colors** (work in both modes):
+    - Primary: Electric blue/cyan (#0ea5e9, #06b6d4)
+    - Secondary: Vibrant purple (#a855f7, #c026d3)
+    - Accent: Cyan (#22d3ee)
+    - Success: Emerald (#10b981)
 - **Typography**: 
   - Primary: Inter (clean, modern)
   - Headers: Space Grotesk or Outfit (geometric, tech-forward)
   - Code/Tech: JetBrains Mono (for specs)
 - **Design Elements**:
   - Minimal border-radius (sharp, modern aesthetic)
-  - Glassmorphism with backdrop-blur
-  - Transparency overlays (bg-white/5, bg-blue-500/10)
+  - Glassmorphism with backdrop-blur (theme-aware)
+  - Light mode: bg-black/5, border-black/10, subtle shadows
+  - Dark mode: bg-white/5, border-white/10, subtle glow
   - Subtle grid patterns and tech-inspired backgrounds
-  - Neon glow effects on hover
+  - Hover effects and state changes (theme-aware)
+- **Theme Switching**:
+  - Automatic based on system preference (prefers-color-scheme)
+  - Optional manual toggle (user preference saved to localStorage)
+  - Smooth transitions between themes
 - **Animations**: Purposeful micro-interactions, smooth transitions, 3D transforms
 - **Imagery**: High-quality photos of 3D printed products, printing process, materials
 
