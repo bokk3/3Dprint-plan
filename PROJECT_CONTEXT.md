@@ -1,39 +1,51 @@
-# Metal/Woodworking Business Landing Page
+# 3Dworks - 3D Printing Business Landing Page
 
 ## Project Mission
-Build a visually stunning, modern landing page that showcases metal and woodworking craftsmanship with an immersive, contemporary design that makes visitors say "wow."
+Build a cutting-edge, visually stunning landing page that showcases precision 3D printing technology with a modern, futuristic design that makes visitors say "wow." Emphasize innovation, precision, and technological excellence.
 
 ## Tech Stack
-- Next.js 15 (App Router)
+- Next.js 16 (App Router)
 - React 19
 - TypeScript (strict mode)
 - Tailwind CSS + shadcn/ui
 - Framer Motion (animations)
-- SQLite (portfolio/testimonials)
+- SQLite (portfolio/projects/testimonials)
 - Docker deployment ready
 
 ## Design Philosophy
-- **Dark Mode First**: Industrial aesthetic with metallic accents
+- **Modern Dark UI**: Tech-forward aesthetic with glassmorphism and blur effects
 - **Color Palette**:
-  - Background: #0a0a0a, #1a1a1a
-  - Primary: Bronze/copper (#cd7f32, #b87333)
-  - Secondary: Steel gray (#71797E, #52595D)
-  - Accent: Warm amber (#FFA500)
-- **Typography**: Bold, industrial fonts
-- **Animations**: Purposeful micro-interactions, parallax, smooth scrolls
-- **Imagery**: High-quality, optimized photos of metalwork and woodworking
+  - Background: #050505, #0a0a0f (deep dark with subtle blue tint)
+  - Primary: Electric blue/cyan (#00d4ff, #0ea5e9)
+  - Secondary: Vibrant purple (#a855f7, #c026d3)
+  - Accent: Neon cyan (#22d3ee)
+  - Success: Neon green (#10b981)
+- **Typography**: 
+  - Primary: Inter (clean, modern)
+  - Headers: Space Grotesk or Outfit (geometric, tech-forward)
+  - Code/Tech: JetBrains Mono (for specs)
+- **Design Elements**:
+  - Minimal border-radius (sharp, modern aesthetic)
+  - Glassmorphism with backdrop-blur
+  - Transparency overlays (bg-white/5, bg-blue-500/10)
+  - Subtle grid patterns and tech-inspired backgrounds
+  - Neon glow effects on hover
+- **Animations**: Purposeful micro-interactions, smooth transitions, 3D transforms
+- **Imagery**: High-quality photos of 3D printed products, printing process, materials
 
 ## Key Sections
-1. Hero - Full-screen with dynamic visuals
-2. Portfolio Gallery - Filterable, animated grid
-3. Services - Interactive cards
-4. Process Timeline - Visual storytelling
-5. Testimonials - Carousel
-6. Contact Form - Validated
-7. About - Craftsmanship story
+1. Hero - Full-screen with dynamic 3D visuals and animated elements
+2. Portfolio Gallery - Filterable grid showcasing 3D printed projects
+3. Services - Interactive cards (Prototyping, Custom Manufacturing, Design)
+4. Technology/Materials - Showcase printers, materials, capabilities
+5. Process Timeline - Visual workflow from design to delivery
+6. Testimonials - Client success stories
+7. Contact Form - File upload for STL/OBJ files
+8. About - Innovation and precision story
 
 ## Performance Targets
-- Lighthouse: 90+ all metrics
+- Lighthouse: 95+ all metrics
 - Mobile-first responsive
 - 60fps animations
 - Optimized images (next/image)
+- Fast 3D model previews

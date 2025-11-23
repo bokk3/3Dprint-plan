@@ -1,9 +1,9 @@
-# Development Rules for Gemini
+# Development Rules for Gemini - 3Dworks
 
 ## Code Generation Standards
 
 ### Framework Rules
-- ALWAYS use Next.js 15 App Router (never Pages Router)
+- ALWAYS use Next.js 16 App Router (never Pages Router)
 - Default to Server Components; only use 'use client' when needed for:
   - useState, useEffect, other React hooks
   - Event handlers (onClick, onChange)
@@ -15,9 +15,20 @@
 - ONLY use Tailwind utility classes (core utilities, no arbitrary values unless necessary)
 - shadcn/ui components for all UI elements
 - Mobile-first: write sm: md: lg: xl: breakpoints
-- Dark mode classes: bg-[#0a0a0a] text-white
-- Consistent spacing: p-4, p-8, p-12, p-16 pattern
+- Dark theme by default: bg-[#050505] bg-[#0a0a0f] text-white
+- Modern aesthetic with minimal rounding (rounded-sm, rounded-md preferred over rounded-lg)
+- Glassmorphism: backdrop-blur-md bg-white/5 border border-white/10
+- Consistent spacing: p-4, p-6, p-8, p-12 pattern
 - NO custom CSS files, NO styled-components, NO emotion
+
+### Color System
+- Primary: text-cyan-400 bg-cyan-500 border-cyan-500
+- Secondary: text-purple-400 bg-purple-500 border-purple-500
+- Accent: text-cyan-300 bg-cyan-400
+- Success: text-emerald-400 bg-emerald-500
+- Backgrounds: bg-[#050505] bg-[#0a0a0f] bg-zinc-950
+- Overlays: bg-white/5 bg-blue-500/10 bg-purple-500/10
+- Borders: border-white/10 border-cyan-500/20
 
 ### Component Patterns
 ```typescript
@@ -45,9 +56,10 @@ export function InteractiveGallery() {
 ### Animation Rules
 - Framer Motion for complex animations
 - Use motion.div, motion.section, etc.
-- Simple transitions: transition-all duration-300
+- Simple transitions: transition-all duration-300 ease-out
 - Respect reduced motion: motion-reduce:transition-none
 - Scroll animations: IntersectionObserver or Framer's viewport props
+- 3D transforms: transform-gpu for performance
 
 ### File Structure
 ```
@@ -68,6 +80,7 @@ export function InteractiveGallery() {
   /db.ts
 /public
   /images
+  /models
 ```
 
 ### Naming Conventions
@@ -89,6 +102,7 @@ export function InteractiveGallery() {
 - ❌ No console.logs in production code
 - ❌ No unoptimized images (always use next/image)
 - ❌ No client components when server components work
+- ❌ No excessive border-radius (keep it sharp and modern)
 
 ### Quality Checklist
 Before completing any component:
@@ -98,6 +112,7 @@ Before completing any component:
 - [ ] Loading/error states handled
 - [ ] Images optimized
 - [ ] Animations smooth (60fps)
+- [ ] Glassmorphism effects applied consistently
 
 ### SEO Requirements
 - Metadata in layout.tsx and page.tsx
